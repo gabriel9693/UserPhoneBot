@@ -23,7 +23,7 @@ export async function run({interaction}) {
     const user = interaction.options.getUser('user');
     const x = interaction.options.getInteger('x');
     
-    if(!x.isInteger()) {
+    if(!Number.isInteger(x)) {
         return interaction.reply("Not a valid integer.");
     }
 
